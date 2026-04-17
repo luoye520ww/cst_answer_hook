@@ -1,0 +1,231 @@
+main {
+	padding-bottom: 144px;
+}
+
+.choice_div {
+	margin-left: 35px;
+}
+
+.form {
+	width: 100%
+}
+
+#items {
+	max-width: 1139px;
+	min-height: 317px;
+	background: rgba(255, 255, 255, 1);
+	box-shadow: 0px 7px 28px 0px rgba(0, 0, 0, 0.11);
+	margin: auto;
+	margin-top: 2em;
+	position: relative;
+}
+
+#exericeLogo {
+	padding-left: 10px;
+	padding-right: 10px;
+	background: rgba(255, 82, 82, 1);
+	border-radius: 5px;
+	color: #FFFFFF;
+	font-size: 18px;
+	margin-right: 7px;
+}
+
+#buttonItem {
+	position: absolute;
+	bottom: 25px;
+	right: 24px;
+}
+
+button {
+/* 	width: 140px;
+	height: 48px; */
+	background: linear-gradient(270deg, rgba(255, 70, 70, 1) 0%,
+		rgba(255, 135, 107, 1) 100%);
+	border-radius: 25px;
+	color: rgba(255, 255, 255, 1);
+	line-height: 20px;
+	font-size: 14px;
+	font-family: PingFangHK-Semibold, PingFangHK;
+	font-weight: 600;
+	border: none;
+	outline: none;
+	margin-left: 12px;
+	margin-right: 12px;
+}
+
+#timeOutBox {
+	width: 91.4%;
+	height: 42px;
+	margin: 0 auto;
+	position: absolute;
+	left: 0;
+	right: 0;
+}
+
+#timeBox {
+	width: 243px;
+	height: 42px;
+	background: rgba(255, 255, 255, 1);
+	box-shadow: 0px 7px 28px 0px rgba(0, 0, 0, 0.11);
+	border-radius: 19px;
+	margin-left: auto;
+	margin-right: auto;
+	margin-top: -1.5em;
+	position: relative;
+	z-index: 2;
+}
+
+#timeItem {
+	text-align: center;
+	/*width: 50%;*/
+	height: 50%;
+	position: absolute;
+	top: 0;
+	right: 0;
+	bottom: 0;
+	left: 0;
+	margin: auto;
+}
+
+#showtime {
+	background: url('../../../images/public/time.png') no-repeat center left;
+	width: 87px;
+	height: 22px;
+	font-size: 16px;
+	font-family: PingFangHK-Semibold, PingFangHK;
+	font-weight: 600;
+	color: rgba(255, 82, 82, 1);
+	line-height: 16px;
+	padding-left: 2em;
+}
+
+#title {
+	font-size: 18px;
+}
+
+_title {
+	line-height: 26px;
+}
+
+s
+ul {
+	margin-top: 1em;
+}
+
+li {
+	padding-bottom: 22px;
+	list-style: none;
+}
+
+li label {
+	padding-left: 1em;
+}
+
+.exerice {
+	padding-bottom: 83px;
+	padding-left: 24px;
+	padding-right: 24px;
+	padding-top: 44px;
+}
+
+.hiddenReback {
+	display: none;
+}
+
+.radio_type {
+	float: left;
+	width: 20px;
+	height: 20px;
+	appearance: none;
+	-moz-appearance: none; /* Firefox */
+	-webkit-appearance: none; /* Safari �� Chrome */
+	position: relative;
+	outline: none;
+	background: url('../../../images/public/Selec.png');
+	background-repeat: no-repeat;
+	background-size: cover;
+	vertical-align: middle;
+}
+
+.radio_type:checked {
+	background: url('../../../images/public/SelectPress.png');
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+
+@media screen and (max-width: 760px) {
+	#title {
+		font-size: 16px;
+	}
+	.exerice {
+		padding-bottom: 93px;
+		padding-left: 13px;
+		padding-right: 13px;
+		padding-top: 34px;
+	}
+	#buttonItem {
+		padding-bottom: 20px;
+		padding-top: 49px;
+		display: flex;
+		justify-content: flex-end;
+	}
+	button {
+/* 		width: 82px;
+		height: 32px; */
+		line-height: 20px;
+		font-size: 14px;
+		font-weight: 600;
+		border: none;
+		outline: none;
+		margin-left: 6px;
+		margin-right: 6px;
+	}
+	.big-btn {
+		/* width: 92px; */
+	}
+	#items {
+		width: 91.4%;
+		min-height: 371px;
+		margin: auto;
+		margin-top: 2em;
+		position: relative;
+	}
+	li {
+		padding-bottom: 20px;
+		list-style: none;
+	}
+	#timeOutBox {
+		/*border: 1px solid red;*/
+		width: 91.4%;
+		height: 42px;
+		margin: 0 auto;
+		position: absolute;
+		left: 0;
+		right: 0;
+	}
+	#timeBox {
+		width: 243px;
+		height: 42px;
+		background: rgba(255, 255, 255, 1);
+		box-shadow: 0px 7px 28px 0px rgba(0, 0, 0, 0.11);
+		border-radius: 19px;
+		margin-left: auto;
+		margin-right: auto;
+		margin-top: -1.5em;
+		position: relative;
+		z-index: 2;
+	}
+	.radio_type {
+		width: 16px;
+		height: 16px;
+	}
+}
+
+@media screen and (max-width: 500px) {
+	main {
+		padding-bottom: 126px;
+	}
+	#choose ul {
+		padding-left: 10px;
+	}
+}
